@@ -13,9 +13,9 @@ I enjoy working across the full stack, from designing relational data models to 
 
 <!-- Portfolio -->
 <br>
-<p align="center">
-  🌇 Spend a quiet evening in my 3D portfolio: <a href="https://jconstmateus.github.io/a-quiet-evening-portfolio/"><b>A Quiet Evening</b></a>
-</p>
+<h3 align="center">
+  🌇 Step into my room at sunset: <a href="https://jconstmateus.github.io/a-quiet-evening-portfolio/">A Quiet Evening</a>
+</h3>
 
 <!-- Banner-->
 <br><br>
