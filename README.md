@@ -5,17 +5,17 @@
 
 <!-- Introduction -->
 <br><br>
-<h3 align="center">
+<h4 align="center">
   
 I enjoy working across the full stack, from designing relational data models to building responsive interfaces. I'm particularly interested in **algorithms** and **artificial intelligence**, and how they can be applied to solve real-world problems.
 
-</h3>
+</h4>
 
 <!-- Portfolio -->
 <br>
-<h3 align="center">
+<h4 align="center">
   🌇 Come in and explore my 3D portfolio: <a href="https://jconstmateus.github.io/a-quiet-evening-portfolio/">A Quiet Evening</a>
-</h3>
+</h4>
 
 <!-- Banner-->
 <br><br>
@@ -52,11 +52,11 @@ I enjoy working across the full stack, from designing relational data models to 
 <div align="center">
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 
@@ -76,6 +76,8 @@ I enjoy working across the full stack, from designing relational data models to 
 ![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0?style=for-the-badge)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 </div>
 
@@ -134,20 +136,22 @@ Next steps:
 
 ### [EuroLens](https://github.com/jconstmateus/EuroLens) 🚧
 
-A data engineering project that collects the full history of euro exchange rates published by the European Central Bank (since 1999), stores it in PostgreSQL and analyses it with SQL:
+A full-stack data project that collects the full history of euro exchange rates published by the European Central Bank (since 1999), stores it in PostgreSQL and shows it in a web app:
 
 - Importer (C# / .NET)
-  - Downloads and unzips the official ECB history file
-  - Parses and cleans the CSV (missing values, discontinued currencies)
+  - Downloads, parses and cleans the official ECB history file (missing values, discontinued currencies)
   - Converts the data from wide to long format (one row per date and currency, 220k+ rows)
-  - Loads it into PostgreSQL (Docker) with parameterized queries and a single transaction
-  - Incremental and idempotent: only new dates are inserted, and re-running never creates duplicates
+  - Incremental and idempotent load into PostgreSQL (Docker), in a single transaction
+- REST API (ASP.NET Core)
+  - Latest rates with the previous published day and the daily change, computed in SQL
+- Frontend (React + TypeScript)
+  - Overview of all currencies with an amount converter, search and sort by daily change
 
 Next steps:
-- Daily scheduled import
-- SQL analysis: daily changes, 30-day moving averages, volatility and anomaly detection
-- REST API (ASP.NET Core) and charts
-- Unit tests with xUnit
+- History pages with charts for each currency
+- Crossing the rates with World Bank / Eurostat data (purchasing power, inflation)
+- Daily scheduled import and unit tests with xUnit
+  
  <!-- Contact -->
 <br><br>
 <div align="center">
