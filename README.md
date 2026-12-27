@@ -123,7 +123,8 @@ An AI-powered study platform combining a flexible academic calendar with intelli
   - Markdown/KaTeX rendering of AI answers
 
 Next steps:
-- Upload of study materials (documents and images) to feed summaries and chat
+- Upload of study materials (documents and images)
+- Retrieval-augmented generation (RAG): summaries, quizzes and tutor answers based on the student's own materials, with references to the source
 - Cloud deployment with automated checks (GitHub Actions)
 
  <!-- EuroLens -->
@@ -141,16 +142,19 @@ A full-stack data project that collects the full history of euro exchange rates 
 - Importer (C# / .NET)
   - Downloads, parses and cleans the official ECB history file (missing values, discontinued currencies)
   - Converts the data from wide to long format (one row per date and currency, 220k+ rows)
-  - Incremental and idempotent load into PostgreSQL (Docker), in a single transaction
+  - Daily scheduled, incremental and idempotent load into PostgreSQL (Docker), in a single transaction
 - REST API (ASP.NET Core)
-  - Latest rates with the previous published day and the daily change, computed in SQL
+  - Latest rates and the history of each currency between any two dates
+  - Daily changes computed in SQL (CTEs, self-joins and window functions)
 - Frontend (React + TypeScript)
   - Overview of all currencies with an amount converter, search and sort by daily change
+  - Interactive history chart for each currency, with custom periods, highs, lows and biggest daily moves
+- Continuous integration (GitHub Actions): lint and build on every push
 
 Next steps:
-- History pages with charts for each currency
+- Insights page: most volatile currencies and detection of unusual days
+- Unit tests with xUnit and cloud deployment
 - Crossing the rates with World Bank / Eurostat data (purchasing power, inflation)
-- Daily scheduled import and unit tests with xUnit
   
  <!-- Contact -->
 <br><br>
