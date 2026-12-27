@@ -5,11 +5,11 @@
 
 <!-- Introduction -->
 <br><br>
-<h4 align="center">
+<h3 align="center">
   
 I enjoy working across the full stack, from designing relational data models to building responsive interfaces. I'm particularly interested in **algorithms** and **artificial intelligence**, and how they can be applied to solve real-world problems.
 
-</h4>
+</h3>
 
 <!-- Portfolio -->
 <br>
